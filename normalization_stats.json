@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "sampling": {
+    "seed": 0,
+    "scene_count": 256,
+    "pixels_per_scene": 8192,
+    "includes_clean_combined": true,
+    "includes_all_noisy_variants": true
+  },
+  "rgb": {
+    "scale": 1.0,
+    "mean": 0.15857997290701029,
+    "std": 0.3196181753512789,
+    "value_count": 31457280
+  },
+  "albedo": {
+    "scale": 1.0,
+    "mean": 0.25769234939152347,
+    "std": 0.2379018090162184,
+    "value_count": 6291456
+  },
+  "depth": {
+    "scale": 1.0,
+    "mean": 1.8944167629160678,
+    "std": 0.9531672444977699,
+    "value_count": 2012714,
+    "invalid_source_value_count": 84438
+  }
+}
